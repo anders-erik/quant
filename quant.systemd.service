@@ -1,0 +1,15 @@
+[Unit]
+Description=Quant backend
+After=network.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+Restart=always
+RestartSec=1
+User=anders
+WorkingDirectory=/daev/quant
+ExecStart=node /daev/quant/server.js
+
+[Install]
+WantedBy=multi-user.target

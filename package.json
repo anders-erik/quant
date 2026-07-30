@@ -1,0 +1,17 @@
+{
+  "name": "crud",
+  "version": "0.0.0",
+  "description": "Quant practice and tracking app using crud-library",
+  "license": "ISC",
+  "author": "anders-erik",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
